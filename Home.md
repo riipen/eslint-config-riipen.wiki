@@ -4,4 +4,4 @@ Welcome to the eslint-config-riipen wiki!
 
 Here are some non `eslint` enforceable best practices that we follow while writing JavaScript / React at Riipen.
 
-* [Import]()
+* [Import](https://github.com/riipen/eslint-config-riipen/wiki/Import)
